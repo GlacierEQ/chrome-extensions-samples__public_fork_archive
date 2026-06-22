@@ -13,9 +13,9 @@
     "@mozilla/readability": "0.5.0",
     "@rollup/plugin-commonjs": "28.0.1",
     "@rollup/plugin-node-resolve": "15.3.0",
-    "dompurify": "3.3.2",
+    "dompurify": "3.4.11",
     "marked": "14.1.4",
-    "rollup": "4.24.4",
+    "rollup": "4.62.2",
     "rollup-plugin-copy": "^3.5.0"
   }
 }
